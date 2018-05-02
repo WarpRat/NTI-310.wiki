@@ -3,3 +3,4 @@ Welcome to the NTI-310 wiki!
 Links to assignments:
 
 [NTI-310: Read Ch. 17 SSO](https://github.com/WarpRat/NTI-310/wiki/Read-Chapter-17:-SSO)
+[NTI-310: Read Chapters 7,8, and 9 of Phoenix Project](https://github.com/WarpRat/NTI-310/wiki/Read-Chapters-7,8,-and-9-of-the-Phoenix-Project)
