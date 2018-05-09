@@ -8,7 +8,7 @@ Why are they afraid of the auditors?
 
 What is a NOC?  (It’s mentioned in the book and we’ve talked about it in class, but you may have to google it)
 
->A Network Operations Center. They are often staffed around the clock which means they have at least one person working the graveyard shift, or nocturnal shift in hospital parlance. This would make someone staffing the network operations center overnight a Noc NOC employee. 
+>A Network Operations Center.
 
 Why do Bill and Chris decide to meet once a week?
 
