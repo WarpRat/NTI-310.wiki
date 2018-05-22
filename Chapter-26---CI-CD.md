@@ -1,0 +1,14 @@
+* What is the difference between between continuous integration and continuous delivery?
+>Continuous integration aims to eliminate or greatly reduce time spent resolving merge conflicts with code bases that have branched significantly since the last merge. By pushing code to the trunk of a projects repo, or even using gargantuan monorepos, greatly reduces the pain around resolving code conflicts. Continuous delivery is the practice of pushing development code to development systems regularly - and then pushing that code on to live systems, sometimes as often as multiple times a day!
+
+* What does continuous integration give programmers?  What does continuous delivery allow programmers to do?
+> CI allows programmers to spend more time writing useful, creative code instead of fixing merge conflicts. CI also often includes automated testing, which allows programmers to see problems with their code quickly so they can 'fail fast' fix the problem and move on. CD allows programmers to test features repeatedly on infrastructure that is identical or at least extremely similar to the production environment. They can deploy large features in a piecemeal manner, not activating the feature in production until the code has already existed on production servers for a long time.
+
+* What does Automate end-to-end mean in this context?
+>That the full process of deploying code is automated, generally from a git commit through several stages of testing and sometimes even all the way to production (provided all tests pass of course)
+
+* What's the purpose of a dev, stage and prod server?
+> Dev and stage are two levels of test, dev being more fluid and more likely to be totally wiped on any given day. A dev environment can almost be considered a 'playground' for multiple developers and infrastructure staff to do initial testing of changes. Staging is much closer to production in configuration and restrictions. Often changes only make it to staging after passing initial tests in dev, but not everything that gets testing in dev will make it to staging. Prod is the full production environment, only verified working builds should make it here, considerable resources are spent to make production highly available and fault tolerant.
+
+* What is environment parity?
+>Environment parity is the idea of keeping your environments as similar as possible, especially stage and prod. Any difference between your test and prod environment can introduce unanticipated failure modes when a build is pushed to prod. For example, if a package gets updated in dev and staging but isn't updated in prod, code that relies on a new feature of that updated package will work great all the way through testing, but the fail in prod.
