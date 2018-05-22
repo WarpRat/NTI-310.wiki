@@ -13,3 +13,5 @@ Links to assignments:
 [NTI-310: Read Chapters 16,17,18, and 19 of Phoenix Project](https://github.com/WarpRat/NTI-310/wiki/Read-Chapters-16,-17,-18,-&-19-of-The-Phoenix-Project)
 
 [NTI-310: Read Chapters 20,21,22, and 23 of Phoenix Project](https://github.com/WarpRat/NTI-310/wiki/Read-Chapters-20,-21,-22,-and-23-of-the-Phoenix-Project)
+
+[Chapter 26: CI/CD](https://github.com/WarpRat/NTI-310/wiki/Chapter-26---CI-CD)
